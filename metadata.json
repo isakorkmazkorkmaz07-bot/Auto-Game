@@ -1,0 +1,6 @@
+{
+  "name": "ATOMARKER Car Wash Simulator",
+  "description": "3D first-person car wash simulator with dynamic dirt & water shaders, procedural vehicles, Web Audio synthesis, and touch-first controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
